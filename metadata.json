@@ -1,0 +1,7 @@
+{
+  "name": "Kinics Construction",
+  "description": "Integrated Construction and Engineering Solutions - Professional Construction Services",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

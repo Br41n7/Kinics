@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://solacegrid.com/sitemap.xml
